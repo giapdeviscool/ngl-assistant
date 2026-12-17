@@ -1,0 +1,7 @@
+{
+  "name": "ngl-assistant",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node ngl.mjs" },
+  "dependencies": { "playwright": "1.58.2" }
+}
